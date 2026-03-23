@@ -1,31 +1,32 @@
-
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
 # EmbeddedChat POC
 
-This project demonstrates integration of Rocket.Chat EmbeddedChat using React (Vite).
+This project demonstrates the integration of Rocket.Chat EmbeddedChat using a React (Vite) application.
 
-## Features
+## 🚀 Features
 - Embedded chat UI
-- Dynamic channel selection
+- Dynamic channel switching
 - Anonymous mode toggle
 - Custom header color
 
-## Demo Server
+## 🛠 Tech Stack
+- React (Vite)
+- EmbeddedChat SDK
+- Rocket.Chat
+
+## 🌐 Demo Server
 https://demo.qa.rocket.chat
 
+## 🧠 Architecture
+
+User (Browser)
+   ↓
+React App (EmbeddedChat Component)
+   ↓
+Rocket.Chat SDK
+   ↓
+Rocket.Chat Server
+   ↓
+MongoDB (Message Storage)
+
+## 📌 Purpose
+This POC was built as part of preparation for GSoC 2026 to demonstrate practical understanding of EmbeddedChat integration and customization.
