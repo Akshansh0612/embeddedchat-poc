@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -28,4 +28,4 @@ This project demonstrates integration of Rocket.Chat EmbeddedChat using React (V
 
 ## Demo Server
 https://demo.qa.rocket.chat
->>>>>>> efe44a83de33dca642f39e2718fe4784663f6ff9
+
