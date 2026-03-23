@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -14,3 +15,17 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+=======
+# EmbeddedChat POC
+
+This project demonstrates integration of Rocket.Chat EmbeddedChat using React (Vite).
+
+## Features
+- Embedded chat UI
+- Dynamic channel selection
+- Anonymous mode toggle
+- Custom header color
+
+## Demo Server
+https://demo.qa.rocket.chat
+>>>>>>> efe44a83de33dca642f39e2718fe4784663f6ff9
